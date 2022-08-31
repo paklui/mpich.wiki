@@ -10,3 +10,13 @@ make[1]: *** [Makefile:32135: all-recursive] Error 1
 make[1]: Leaving directory '/global/home/paklui/mpich/mpich/build'
 make: *** [Makefile:9219: all] Error 2
 ```
+
+instead of yaksuri_hipi_pup_bool.lo, got yaksuri_hipi_pup__Bool.lo instead
+```
+  CC       src/backend/seq/hooks/yaksuri_seq_hooks.lo
+  CC       src/backend/seq/pup/yaksuri_seqi_pup__Bool.lo
+  CC       src/backend/seq/pup/yaksuri_seqi_pup_hvector__Bool.lo
+  CC       src/backend/seq/pup/yaksuri_seqi_pup_hvector_hvector__Bool.lo
+```
+
+libtool is missing, need to install libtool-bin
